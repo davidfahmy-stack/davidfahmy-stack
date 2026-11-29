@@ -1,4 +1,4 @@
-# Hi there, I'm David Fahmy! 👋
+Mi# Hi there, I'm David Fahmy! 👋
 ### Full Stack Developer (.NET & React / Angular) | BIS Student @ Future Academy
 
 <p align="left">
@@ -82,8 +82,39 @@ Beyond writing clean code, I serve as **Head of Social Media at Enactus FA Helio
 </p>
 
 ---
+<div align="center">
 
+<!-- Header Banner Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:1E293B,100:38BDF8&height=160&section=header&text=David%20Fahmy&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20.NET%20%E2%80%A2%20React%20%E2%80%A2%20Angular%20%E2%80%A2%20TypeScript&descAlignY=62&descSize=16" width="100%" />
+
+<!-- Dynamic Typing Subtitle -->
+<a href="https://github.com/davidfahmy-stack">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=%2F%2F+Engineering+Modern+Web+Architecture;ASP.NET+%2B+React+%2F+Angular+%2B+TypeScript;BIS+Senior+%40+Future+Academy+(GPA+3.7%2F4.0);Head+of+Social+Media+%40+Enactus+FA+Heliopolis" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- Social & Contact Badges -->
 <p align="center">
-  <i>"Combining clean code, robust architecture, and polished UI to build meaningful digital solutions."</i><br>
-  <b>Let's connect on <a href="https://linkedin.com/in/david-fahmy">LinkedIn</a>!</b>
+  <a href="https://linkedin.com/in/david-fahmy"><img src="https://img.shields.io/badge/LinkedIn-0B0F19?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="mailto:dividfahmy@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F19?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <a href="https://github.com/davidfahmy-stack?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0B0F19?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" /></a>
 </p>
+
+</div>
+
+---
+
+## 👨‍💻 Developer Profile
+
+```ts
+const davidFahmy = {
+  role: "Full Stack Developer Trainee",
+  location: "Cairo, Egypt",
+  education: "B.Sc. Business Information Systems (BIS) @ Future Academy (GPA 3.7/4.0)",
+  training: "Full Stack Web Development @ Route Academy (Cycle 48)",
+  leadership: "Head of Social Media @ Enactus FA Heliopolis",
+  languages: ["Arabic (Native)", "English (Professional)", "Italian (Professional)"],
+  openTo: ["Full Stack / Frontend / .NET Internships", "Junior Developer Roles"]
+};
+
