@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Native 3D Engineering Banner (Synced with LinkedIn) -->
-<img src="./assets/banner.jpg" alt="David Fahmy — Full Stack Developer" width="100%" />
+<img src="./1795982298908.png" alt="David Fahmy — Full Stack Developer" width="100%" />
 
 <br/><br/>
 
