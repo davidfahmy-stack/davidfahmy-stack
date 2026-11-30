@@ -7,7 +7,7 @@
 
 <!-- Verified Action Badges -->
 <p align="center">
-  <a href="PUT_YOUR_LINKEDIN_URL_HERE" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0B0F19?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://linkedin.com/in/david-fahmy-dev" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0B0F19?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>&nbsp;
   <a href="mailto:dividfahmy@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F19?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>&nbsp;
   <a href="https://github.com/davidfahmy-stack?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/Repositories-0B0F19?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" /></a>
 </p>
@@ -117,5 +117,5 @@ _Telemetry syncing via GitHub Actions..._
 
 <div align="center">
   <i>"Clean backend architecture meets sharp, responsive interfaces."</i><br/><br/>
-  <a href="PUT_YOUR_LINKEDIN_URL_HERE" target="_blank"><b>Let's Connect on LinkedIn ↗</b></a>
+  <a href="https://linkedin.com/in/david-fahmy-dev"  target="_blank"><b>Let's Connect on LinkedIn ↗</b></a>
 </div>
